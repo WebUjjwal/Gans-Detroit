@@ -1,0 +1,253 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Bold-Italic.otf") format("opentype");
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Bold.otf") format("opentype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Extra-Bold-Italic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Extra-Bold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Extra-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Extra-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Medium-Italic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Regular-Italic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Regular.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Semi-Bold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Semi-Light-Italic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Semi-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Semibold-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Thin-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Widy";
+  src: url("../../public/fonts/Widy-Thin.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@layer base {
+  ._container {
+    @apply w-full max-w-[1620px] mx-auto px-[14px];
+  }
+  .h1 {
+    @apply text-3xl md:text-5xl font-extrabold text-black;
+  }
+  .h2 {
+    @apply text-2xl md:text-4xl font-bold text-black;
+  }
+  .h3 {
+    @apply text-xl md:text-3xl font-bold text-black;
+  }
+  .h4 {
+    @apply text-2xl font-bold text-black;
+  }
+  .h5 {
+    @apply text-xl font-bold text-black;
+  }
+  .h6 {
+    @apply text-lg font-bold text-black;
+  }
+  .p {
+    @apply text-xs sm:text-base font-light text-black;
+  }
+
+  .inter {
+    font-family: "Inter", serif;
+  }
+
+  body {
+    font-family: "Widy", sans-serif;
+  }
+
+  ::-moz-selection {
+    background: #000000;
+    color: #ffffff;
+  }
+
+  ::-webkit-selection {
+    background: #000000;
+    color: #ffffff;
+  }
+
+  ::selection {
+    background: #000000;
+    color: #ffffff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    background: #fff;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 4px;
+  }
+}
+
+/* Hide scrollbar for all browsers */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.swiper-pagination-bullet {
+  background-color: gray;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: black;
+}
+
+.swiper-pagination {
+  bottom: -5px !important;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  width: 48px !important;
+  height: 48px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background-color: #fff !important;
+  border-radius: 100% !important;
+  color: #000 !important;
+  font-size: 13px !important;
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after {
+  display: none;
+}
+
+.swiper-button-disabled,
+.swiper-button-disabled {
+  opacity: 1 !important;
+  background-color: rgba(128, 128, 128, 0.616) !important;
+  color: white !important;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #000000 !important;
+}
+#hi {
+  .swiper-pagination-bullet-active {
+    background-color: #fff !important;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .custom-swiper-navigation {
+    display: none !important;
+  }
+}
